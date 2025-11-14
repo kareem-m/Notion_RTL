@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "Notion RTL",
+    "version": "1.0",
+    "description": "Enable RTL for Arabic text in Notion",
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.notion.so/*"
+            ],
+            "js": [
+                "main.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "permissions": [
+        "activeTab"
+    ]
+}
